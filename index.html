@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inside story</title>
+  <style>
+
+    @import "tailwindcss";
+  </style>
+</head>
+<body class="bg-green-50 min-h-screen flex flex-col items-center py-10">
+  <div class="max-w-6xl w-full p-8 bg-green-50 border border-transparent">
+    <div class="flex justify-between items-center mb-10">
+      <h1 class="text-4xl font-extrabold leading-tight">Inside story of our <span class="underline decoration-yellow-400">company.</span></h1>
+      <button class="bg-black text-white px-4 py-2 rounded-lg">Go to Blog</button>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bg-white shadow-md rounded-xl overflow-hidden">
+        <img src="https://picsum.photos/600/350?random=1" alt="img1" class="w-full object-cover h-44">
+        <div class="p-4">
+          <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded">TECHNOLOGY</span>
+          <h2 class="text-lg font-semibold mt-3">A Discount Cartridge dsu is Better Ever.</h2>
+          <div class="mt-4"><i class="bi bi-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <div class="bg-white shadow-md rounded-xl overflow-hidden">
+        <img src="https://picsum.photos/600/350?random=2" alt="img2" class="w-full object-cover h-44">
+        <div class="p-4">
+          <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">DESIGN</span>
+          <h2 class="text-lg font-semibold mt-3">Good design is the key of business.</h2>
+          <div class="mt-4"><i class="bi bi-arrow-right"></i></div>
+        </div>
+      </div>
+
+      <div class="bg-white shadow-md rounded-xl overflow-hidden">
+        <img src="https://picsum.photos/600/350?random=3" alt="img3" class="w-full object-cover h-44">
+        <div class="p-4">
+          <span class="text-xs bg-pink-100 text-pink-800 px-2 py-1 rounded">SUPPORT</span>
+          <h2 class="text-lg font-semibold mt-3">Client satisfaction is the goal of business success.</h2>
+          <div class="mt-4"><i class="bi bi-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import 'bootstrap-icons/font/bootstrap-icons.css';
+  </script>
+</body>
+</html>
